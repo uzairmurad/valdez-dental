@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Valdez Dental — Dentist in Valdez, Alaska</title>
+  <meta name="description" content="Book an appointment at Valdez Dental, 128 Pioneer Drive, Valdez AK. Call (907) 835-4940.">
+  <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/696c624f2bf23108c1878692/55fa568c-7240-4186-a46c-06ce3ee200c5/color-valdez-dental-logo-transparent.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gloock&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/output.css">
+</head>
+<body>
+
+<div id="progress" class="fixed inset-x-0 top-0 z-[70] h-1 origin-left scale-x-0 bg-lime-2"></div>
+<header id="site-header" class="sticky top-0 z-50 py-3">
+  <div class="wrap">
+    <nav class="nav-shell flex items-center justify-between rounded-full bg-white/85 py-2 pr-2 pl-5 ring-1 ring-forest/5 backdrop-blur-xl transition-shadow duration-500">
+      <a href="index.html" class="shrink-0"><img src="https://images.squarespace-cdn.com/content/v1/696c624f2bf23108c1878692/55fa568c-7240-4186-a46c-06ce3ee200c5/color-valdez-dental-logo-transparent.png" alt="Valdez Dental" class="h-10 w-auto " onerror="this.onerror=null;this.src='src/img/logo.svg'"></a>
+      <div class="hidden items-center gap-1 md:flex"><a href="index.html" class="nav-a">Home</a><a href="about.html" class="nav-a">About</a><a href="services.html" class="nav-a">Services</a><a href="contact.html" class="nav-a active">Contact</a></div>
+      <div class="flex items-center gap-2">
+        <a href="tel:+19078354940" class="hidden items-center gap-2 px-3 text-sm font-semibold lg:flex"><span class="relative flex h-2 w-2"><span class="absolute h-full w-full animate-ping-slow rounded-full bg-lime-2"></span><span class="relative h-2 w-2 rounded-full bg-fern"></span></span>(907) 835-4940</a>
+        <a href="contact.html#appointment" class="btn btn-forest hidden sm:inline-flex" >Book a visit<span class="ico"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <button id="menu-btn" aria-label="Menu" aria-expanded="false" class="grid h-11 w-11 place-items-center rounded-full bg-forest text-lime md:hidden">
+          <svg data-open class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg>
+          <svg data-close class="hidden h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="mt-2 hidden rounded-4xl bg-white p-4 shadow-2xl md:hidden"><a href="index.html" class="block rounded-2xl px-4 py-3 text-lg font-medium hover:bg-cream">Home</a><a href="about.html" class="block rounded-2xl px-4 py-3 text-lg font-medium hover:bg-cream">About</a><a href="services.html" class="block rounded-2xl px-4 py-3 text-lg font-medium hover:bg-cream">Services</a><a href="contact.html" class="block rounded-2xl px-4 py-3 text-lg font-medium hover:bg-cream">Contact</a><div class="mt-3"><a href="contact.html#appointment" class="btn btn-forest w-full justify-between" >Book a visit<span class="ico"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
+  </div>
+</header>
+<main>
+
+<section class="topo pt-10 pb-6"><div class="wrap grid items-end gap-8 lg:grid-cols-12"><div class="lg:col-span-8"><span class="chip reveal">Contact</span><h1 class="h1 mt-6"><span class="w-up"><span style="--d:0ms">Book</span></span> <span class="w-up"><span style="--d:75ms">your</span></span> <span class="serif text-fern">visit.</span></h1></div><p class="reveal text-lg text-moss lg:col-span-4" style="--d:300ms">Pick a date and day — we'll call to confirm. Open Monday to Thursday, 9 to 5.</p></div></section>
+<section id="appointment" class="wrap scroll-mt-28 py-12">
+  <div class="grid gap-6 lg:grid-cols-12">
+    <div class="reveal reveal-l lg:col-span-8">
+      <form id="appt-form" class="rounded-[2.5rem] bg-white p-6 ring-1 ring-forest/5 shadow-[0_30px_80px_-40px_rgb(22_54_40/.35)] md:p-10" novalidate>
+        <div class="flex flex-wrap items-center justify-between gap-3"><h2 class="text-3xl">Request an appointment</h2><span class="rounded-full bg-lime px-3 py-1 text-xs font-semibold">Mon – Thu · 9:00 AM – 5:00 PM</span></div>
+        <div class="mt-8 grid gap-5 md:grid-cols-2">
+          <div><label class="label" for="name">Full name</label><input class="field" id="name" name="name" required placeholder="Your name"></div>
+          <div><label class="label" for="phone">Phone</label><input class="field" id="phone" name="phone" type="tel" required placeholder="(907) 000-0000"></div>
+          <div><label class="label" for="email">Email</label><input class="field" id="email" name="email" type="email" placeholder="you@email.com"></div>
+          <div><label class="label" for="service">Service</label><select class="field" id="service" name="service" required><option value="">Choose a service…</option><option>General Dentistry</option><option>Preventative Dentistry</option><option>Restorative Dentistry</option><option>Cosmetic Dentistry</option><option>Painful tooth</option><option>Not sure yet</option></select></div>
+        </div>
+        <div class="mt-8"><span class="label">Quick pick a day</span><div class="grid grid-cols-4 gap-2 sm:grid-cols-7"><button type="button" class="day-chip" data-day="1" >Mon</button><button type="button" class="day-chip" data-day="2" >Tue</button><button type="button" class="day-chip" data-day="3" >Wed</button><button type="button" class="day-chip" data-day="4" >Thu</button><button type="button" class="day-chip is-off" data-day="5" disabled>Fri</button><button type="button" class="day-chip is-off" data-day="6" disabled>Sat</button><button type="button" class="day-chip is-off" data-day="0" disabled>Sun</button></div></div>
+        <div class="mt-5 grid gap-5 md:grid-cols-3">
+          <div><label class="label" for="appt-date">Date</label><input class="field" id="appt-date" name="date" type="date" required><p id="date-note" class="mt-2 text-xs"></p></div>
+          <div><label class="label" for="appt-day">Day</label><select class="field" id="appt-day" name="day" required><option value="">Select day…</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option disabled>Friday (closed)</option><option disabled>Saturday (closed)</option><option disabled>Sunday (closed)</option></select></div>
+          <div><label class="label" for="appt-time">Time</label><select class="field" id="appt-time" name="time" required><option value="">Select time…</option></select></div>
+        </div>
+        <div class="mt-5"><span class="label">I am a</span><div class="flex flex-wrap gap-2 text-sm font-semibold">
+          <label class="cursor-pointer"><input type="radio" name="patient" value="new" class="peer sr-only" checked><span class="block rounded-full border border-forest/10 px-4 py-2 transition peer-checked:border-forest peer-checked:bg-forest peer-checked:text-lime">New patient</span></label><label class="cursor-pointer"><input type="radio" name="patient" value="returning" class="peer sr-only" ><span class="block rounded-full border border-forest/10 px-4 py-2 transition peer-checked:border-forest peer-checked:bg-forest peer-checked:text-lime">Returning patient</span></label><label class="cursor-pointer"><input type="radio" name="patient" value="child" class="peer sr-only" ><span class="block rounded-full border border-forest/10 px-4 py-2 transition peer-checked:border-forest peer-checked:bg-forest peer-checked:text-lime">Booking for my child</span></label>
+        </div></div>
+        <div class="mt-5"><label class="label" for="msg">Message (optional)</label><textarea class="field min-h-28" id="msg" name="message" placeholder="Anything we should know?"></textarea></div>
+        <button type="submit" class="btn btn-forest mt-8">Send request<span class="ico"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></button>
+        <div id="appt-success" class="mt-6 hidden rounded-3xl bg-forest p-6 text-white"><p class="text-2xl font-semibold text-lime">Thank you — request received!</p><p data-summary class="mt-2 text-white/75"></p></div>
+      </form>
+    </div>
+    <aside class="space-y-5 lg:col-span-4">
+      <div class="card reveal reveal-r"><h3 class="text-xl">Office hours</h3><ul class="mt-4 divide-y divide-forest/5 text-sm"><li class="flex justify-between py-2.5"><span>Monday</span><span class="font-semibold">9:00 AM – 5:00 PM</span></li><li class="flex justify-between py-2.5"><span>Tuesday</span><span class="font-semibold">9:00 AM – 5:00 PM</span></li><li class="flex justify-between py-2.5"><span>Wednesday</span><span class="font-semibold">9:00 AM – 5:00 PM</span></li><li class="flex justify-between py-2.5"><span>Thursday</span><span class="font-semibold">9:00 AM – 5:00 PM</span></li><li class="flex justify-between py-2.5 text-moss"><span>Friday – Sunday</span><span>Closed</span></li></ul></div>
+      <div class="reveal reveal-r rounded-[2rem] bg-forest p-7 text-white" style="--d:120ms"><h3 class="text-xl">Get in touch</h3><ul class="mt-4 space-y-3 text-sm text-white/80"><li class="flex gap-2"><svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>128 Pioneer Drive, Valdez, Alaska 99686</li><li class="flex gap-2"><svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a class="font-semibold text-lime" href="tel:+19078354940">(907) 835-4940</a></li><li class="flex gap-2"><svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@valdezdental.org">info@valdezdental.org</a></li></ul></div>
+      <div class="reveal reveal-r overflow-hidden rounded-[2rem]" style="--d:240ms"><iframe title="Map to Valdez Dental" class="h-64 w-full" loading="lazy" src="https://www.google.com/maps?q=128+Pioneer+Dr,+Valdez,+AK+99686&output=embed"></iframe></div>
+    </aside>
+  </div>
+</section>
+
+
+<section class="wrap py-20">
+  <div class="reveal reveal-z relative overflow-hidden rounded-[2.5rem] bg-forest text-white">
+    <div class="absolute inset-0 opacity-30"><img src="https://images.squarespace-cdn.com/content/v1/696c624f2bf23108c1878692/fea7dc22-fad4-4ebe-8541-7eca875a288b/2025-08-09_Women%27s-Silver-Salmon-Derby-04.JPG" alt="" class="h-full w-full object-cover" style="object-position:center 40%" loading="lazy" onerror="this.style.opacity=0"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-forest via-forest/90 to-forest/40"></div>
+    <div class="relative grid items-end gap-10 p-8 md:p-16 lg:grid-cols-12">
+      <div class="lg:col-span-8"><span class="chip chip-dark">New name, same friendly faces</span>
+        <h2 class="h2 mt-6">Need a dentist <span class="serif text-lime">in Valdez?</span></h2>
+        <p class="mt-5 max-w-xl text-white/70">Compassionate care for patients of all ages — caring for our community, one smile at a time.</p></div>
+      <div class="flex flex-wrap gap-3 lg:col-span-4 lg:justify-end"><a href="contact.html#appointment" class="btn btn-lime " >Book a visit<span class="ico"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a href="tel:+19078354940" class="btn btn-glass " >(907) 835-4940<span class="ico"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-forest pt-20 pb-8 text-white">
+  <div class="wrap">
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-12">
+      <div class="lg:col-span-4"><a href="index.html"><img src="https://images.squarespace-cdn.com/content/v1/696c624f2bf23108c1878692/55fa568c-7240-4186-a46c-06ce3ee200c5/color-valdez-dental-logo-transparent.png" alt="Valdez Dental" class="h-12 w-auto logo-white" onerror="this.onerror=null;this.src='src/img/logo.svg'"></a><p class="mt-5 max-w-xs text-white/60">Caring for our community, one smile at a time.</p></div>
+      <div class="lg:col-span-2"><h4 class="mb-4 text-sm text-white/40">Pages</h4><ul class="space-y-2 text-white/80"><li><a class="transition hover:text-lime" href="index.html">Home</a></li><li><a class="transition hover:text-lime" href="about.html">About</a></li><li><a class="transition hover:text-lime" href="services.html">Services</a></li><li><a class="transition hover:text-lime" href="contact.html">Contact</a></li></ul></div>
+      <div class="lg:col-span-3"><h4 class="mb-4 text-sm text-white/40">Services</h4><ul class="space-y-2 text-white/80"><li><a class="transition hover:text-lime" href="services.html">General Dentistry</a></li><li><a class="transition hover:text-lime" href="services.html">Preventative Dentistry</a></li><li><a class="transition hover:text-lime" href="services.html">Restorative Dentistry</a></li><li><a class="transition hover:text-lime" href="services.html">Cosmetic Dentistry</a></li></ul></div>
+      <div class="lg:col-span-3"><h4 class="mb-4 text-sm text-white/40">Visit us</h4><ul class="space-y-3 text-white/80">
+        <li class="flex gap-2"><svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>128 Pioneer Drive, Valdez, Alaska 99686</li><li class="flex gap-2"><svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a class="hover:text-lime" href="tel:+19078354940">(907) 835-4940</a></li>
+        <li class="flex gap-2"><svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a class="hover:text-lime" href="mailto:info@valdezdental.org">info@valdezdental.org</a></li><li class="flex gap-2"><svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mon – Thu · 9:00 AM – 5:00 PM</li></ul></div>
+    </div>
+    <div class="mt-16 overflow-hidden"><p class="pb-[2vw] font-display text-[13vw] leading-[.9] font-semibold tracking-[-.05em] whitespace-nowrap text-white/[.06] select-none">Valdez Dental</p></div>
+    <div class="mt-4 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/40 md:flex-row"><p>© <span data-year></span> Valdez Dental · formerly Paul J. Silveira, DMD</p><p>Valdez, Alaska</p></div>
+  </div>
+</footer>
+<script src="src/main.js"></script>
+</body>
+</html>

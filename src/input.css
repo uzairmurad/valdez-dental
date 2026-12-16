@@ -1,0 +1,162 @@
+/* ============================================
+   Valdez Dental — Foundation (Tailwind v4)
+   Build: npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch
+   Style: Gardener-inspired — earthy forest greens, cream, fresh lime accent
+   ============================================ */
+@import "tailwindcss";
+
+@source "../*.html";
+@source "./main.js";
+
+/* ---------- Design tokens ---------- */
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Gloock", ui-serif, Georgia, serif;
+
+  --color-forest: #163628;      /* deep green (dark) */
+  --color-forest-2: #214b37;
+  --color-fern: #2f6b4f;        /* mid green */
+  --color-lime: #d3ef76;        /* accent */
+  --color-lime-2: #bedd55;
+  --color-cream: #f5f2e9;       /* page background */
+  --color-sand: #e8e1cf;
+  --color-moss: #6d7a6f;        /* muted text */
+
+  --radius-4xl: 2rem;
+
+  --animate-marquee: marquee 34s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-sway: sway 5s ease-in-out infinite;
+  --animate-spin-slow: spin 22s linear infinite;
+  --animate-ping-slow: ping 2.4s cubic-bezier(0,0,.2,1) infinite;
+
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  @keyframes sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html { scroll-behavior: smooth; overflow-x: clip; }
+  body { @apply bg-cream font-sans text-forest antialiased; overflow-x: clip; }
+  h1, h2, h3, h4 { @apply font-display font-semibold tracking-tight; }
+  ::selection { @apply bg-lime text-forest; }
+}
+
+/* ---------- Components ---------- */
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-7xl px-5 md:px-8; }
+
+  .chip { @apply inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-1.5 text-sm font-semibold text-forest ring-1 ring-forest/10 backdrop-blur; }
+  .chip::before { content: ""; @apply h-2 w-2 rounded-full bg-lime-2; }
+  .chip-dark { @apply bg-white/10 text-white ring-white/15; }
+  .chip-dark::before { @apply bg-lime; }
+
+  .h1 { @apply text-5xl leading-[1] tracking-[-.035em] md:text-7xl lg:text-[5.75rem]; }
+  .h2 { @apply text-4xl leading-[1.05] tracking-[-.03em] md:text-5xl lg:text-6xl; }
+  .serif { @apply font-serif font-normal tracking-normal italic; }
+
+  .btn {
+    @apply relative inline-flex items-center gap-3 overflow-hidden rounded-full py-2 pr-2 pl-6 text-[15px] font-semibold transition-all duration-300 hover:-translate-y-0.5;
+  }
+  .btn .ico { @apply relative grid h-10 w-10 place-items-center overflow-hidden rounded-full; }
+  .btn .ico svg { @apply absolute transition-transform duration-500; }
+  .btn .ico svg:last-child { @apply -translate-x-8 translate-y-8; }
+  .btn:hover .ico svg:first-child { @apply translate-x-8 -translate-y-8; }
+  .btn:hover .ico svg:last-child { @apply translate-x-0 translate-y-0; }
+  .btn-lime { @apply bg-lime text-forest hover:bg-lime-2; }
+  .btn-lime .ico { @apply bg-forest text-lime; }
+  .btn-forest { @apply bg-forest text-white hover:bg-forest-2; }
+  .btn-forest .ico { @apply bg-lime text-forest; }
+  .btn-white { @apply bg-white text-forest ring-1 ring-forest/10; }
+  .btn-white .ico { @apply bg-forest text-white; }
+  .btn-glass { @apply border border-white/25 bg-white/10 text-white backdrop-blur hover:bg-white/20; }
+  .btn-glass .ico { @apply bg-white text-forest; }
+
+  .card { @apply rounded-4xl bg-white p-7 ring-1 ring-forest/5 transition-all duration-500; }
+  .lift { @apply hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-30px_rgb(22_54_40/.35)]; }
+
+  .spot { position: relative; overflow: hidden; isolation: isolate; }
+  .spot::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity .4s;
+    background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgb(211 239 118 / .3), transparent 70%);
+  }
+  .spot:hover::before { opacity: 1; }
+  .tilt { @apply transition-transform duration-300 ease-out will-change-transform; }
+
+  .zoom { @apply overflow-hidden; }
+  .zoom img { @apply transition-transform duration-[1100ms] ease-out; }
+  .zoom:hover img, .group:hover .zoom img { @apply scale-105; }
+
+  .nav-a { @apply rounded-full px-4 py-2 text-[15px] font-medium text-forest/70 transition hover:text-forest; }
+  .nav-a.active { @apply bg-forest text-lime; }
+
+  .field {
+    @apply w-full rounded-2xl border border-forest/10 bg-cream px-4 py-3.5 text-[15px] outline-none transition placeholder:text-moss/60 focus:border-fern focus:bg-white focus:ring-4 focus:ring-lime/40;
+  }
+  .label { @apply mb-2 block text-xs font-semibold tracking-wider text-moss uppercase; }
+
+  .day-chip {
+    @apply cursor-pointer rounded-2xl border border-forest/10 bg-cream px-2 py-3 text-center text-sm font-semibold transition hover:border-fern;
+  }
+  .day-chip.is-active { @apply border-forest bg-forest text-lime; }
+  .day-chip.is-off { @apply cursor-not-allowed opacity-40 line-through; }
+
+  .scrub-w { @apply text-forest/15 transition-colors duration-300; }
+  .scrub-w.is-lit { @apply text-forest; }
+
+  .cursor-ring {
+    @apply pointer-events-none fixed top-0 left-0 z-[100] -mt-3 -ml-3 hidden h-6 w-6 rounded-full bg-lime mix-blend-multiply transition-[width,height,margin] duration-300 md:block;
+  }
+  .cursor-ring.is-big { @apply -mt-8 -ml-8 h-16 w-16; }
+
+  /* scroll-expanding hero image */
+  [data-expand] {
+    clip-path: inset(0 var(--inset, 4%) round var(--round, 40px));
+    will-change: clip-path;
+  }
+
+  /* original transparent logo on dark backgrounds */
+  .logo-white { filter: brightness(0) invert(1); }
+}
+
+/* ---------- Animation utilities ---------- */
+@layer utilities {
+  .reveal {
+    opacity: 0; transform: translateY(40px);
+    transition: opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1);
+    transition-delay: var(--d, 0ms);
+  }
+  .reveal-l { transform: translateX(-50px); }
+  .reveal-r { transform: translateX(50px); }
+  .reveal-z { transform: scale(.94); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  .w-up { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .1em; }
+  .w-up > span { display: inline-block; transform: translateY(110%); transition: transform 1.1s cubic-bezier(.2,.8,.2,1); transition-delay: var(--d, 0ms); }
+  .loaded .w-up > span { transform: none; }
+
+  .clip-reveal { position: relative; overflow: hidden; isolation: isolate; }
+  .clip-reveal::after {
+    content: ""; position: absolute; inset: 0; z-index: 2; background: var(--color-lime);
+    transform-origin: top; transition: transform 1.3s cubic-bezier(.7,0,.2,1);
+  }
+  .clip-reveal.in::after { transform: scaleY(0); transform-origin: bottom; }
+  .clip-reveal img { transform: scale(1.2); transition: transform 1.6s cubic-bezier(.2,.7,.2,1) !important; }
+  .clip-reveal.in img { transform: scale(1); }
+
+  .fade-x { mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent); }
+  .pause-hover:hover { animation-play-state: paused; }
+  .topo {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' fill='none' stroke='%23163628' stroke-opacity='.06' stroke-width='1.2'%3E%3Cpath d='M0 40c30-20 50 20 80 0s50-20 80 0M0 80c30-20 50 20 80 0s50-20 80 0M0 120c30-20 50 20 80 0s50-20 80 0'/%3E%3C/svg%3E");
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal, .w-up > span, .clip-reveal img { opacity: 1 !important; transform: none !important; }
+  .clip-reveal::after, .cursor-ring { display: none !important; }
+  [data-expand] { clip-path: none !important; }
+  .scrub-w { color: inherit !important; }
+}
